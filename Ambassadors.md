@@ -1,0 +1,1 @@
+Please add your name, bio, location, website link, and GitHub profile here. Also, include details about your work as a CrowdSec ambassador.
