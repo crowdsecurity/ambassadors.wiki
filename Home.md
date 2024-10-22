@@ -40,14 +40,3 @@ Join us in shaping the future of cybersecurity with CrowdSec!
     * Documentation support: Contribute to improving CrowdSec's documentation by providing feedback and updates.
     * Advocacy: Act as a passionate advocate for CrowdSec, spreading the word about its mission and impact in cybersecurity.
     * Code contributions: Contribute to CrowdSec's open source codebase, whether through bug fixes, new features, or improving existing functionality.
-
-### Important Dates
-CrowdSec Ambassador Program applications run twice a year. Here is the general schedule for each year:
-
-November 2024: Start of the next Ambassador Program cohort.
-
-November 2025: End of the current Ambassador Program year.
-
-November 2025: Deadline for existing Ambassadors to renew their status for the next year.
-
-May 2025: Start of the next cohort (6 months after the current cohort ends).
