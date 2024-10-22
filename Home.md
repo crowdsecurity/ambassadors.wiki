@@ -1,42 +1,18 @@
-## 🏆 About the program
-The CrowdSec Ambassador Program brings together our most passionate and creative users from all over the world.
+# Welcome to the CrowdSec Ambassadors wiki!
 
-Ambassadors are dedicated users who are enthusiastic about advancing CrowdSec’s mission by educating others and strengthening the collaborative cybersecurity community. We’ll provide you with resources, guides, and inspiration to help you share CrowdSec with your network. You’ll also have the opportunity to connect with cybersecurity experts, exchange best practices, overcome challenges together, and collaborate with peers who are equally committed to creating a safer, more secure digital environment.
+## Purpose of the CrowdSec Ambassadors program:
+The CrowdSec Ambassador Program aims to bring together passionate users who are dedicated to advancing CrowdSec’s mission of collaborative cybersecurity. The program provides a platform for ambassadors to educate others, share their expertise, and contribute to a safer digital environment. By fostering a community of committed cybersecurity professionals, we aim to expand CrowdSec's global network and create a crowd-powered threat intelligence system.
 
-Join us in growing the world’s largest crowd-powered cyber threat intelligence network.
+## Goals and objectives:
+* Content creation: Ambassadors will create and publish CrowdSec-related articles or videos to increase knowledge and awareness.
+* Event participation: Ambassadors are encouraged to organize or speak at events to promote CrowdSec, with support from the program for hosting and participating in conferences or meetups.
+* Community engagement: Ambassadors will actively engage with the CrowdSec community on platforms like Discord, sharing insights, answering questions, and supporting fellow members.
+* Advocacy: Ambassadors will amplify CrowdSec’s mission by advocating for it in professional circles and promoting its role in enhancing global cybersecurity.
+* Collaborative projects: Ambassadors are encouraged to participate in collaborative projects, such as contributing to CrowdSec’s codebase, improving documentation, or supporting community-driven initiatives.
 
-## 🗣️ Who is a CrowdSec Ambassador?
-Our incredible community is the heart of CrowdSec, and we deeply value every member. Some members consistently go above and beyond, sharing their knowledge and expertise to help others within the community. Contributions from our Ambassadors may include creating content, speaking at or organizing events, or answering questions on our community platforms.
+## Ambassadors
+* add your name
+* add your name
+* add your name
 
-Do you:
-* Love supporting others? 
-* Actively contribute to the CrowdSec community? 
-* Demonstrate expertise in cybersecurity?
-* Feel passionate about CrowdSec’s mission?
-
-If so, we’d love to have you as a CrowdSec Ambassador!
-
-## ⚡ Why become a CrowdSec Ambassador?
-
-**Program benefits:**
-
-With the CrowdSec Ambassador Program, we aim to recognize your contributions, set you up for success, and build a global network of cybersecurity ambassadors. As an Ambassador, you can expect several benefits, including:
-* The recognition of the community
-* Receive support, funding, and/or training for hosting events, speaking at conferences, or creating content
-* Early access to new features
-* Priority product support
-* Special swag and promotional materials
-Join us in shaping the future of cybersecurity with CrowdSec!
-
-**Program responsibilities:**
-* You ♥️ CrowdSec!
-* You're passionate about spreading the word about CrowdSec and its mission
-* You can commit at least 1-2 hours per month to the program (creating CrowdSec content, hosting events, or participating in projects that help educate or engage the community)
-* You're able to participate in our Ambassador community channel at least once a week, connecting with other Ambassadors and the CrowdSec Team
-* What you will do as a CrowdSec Ambassador:
-    * Content creation: Publish at least 3 articles or videos per year related to CrowdSec.
-    * Community engagement: Actively participate in Discord by sharing resources, answering questions, and supporting fellow community members.
-    * Event involvement: Speak at or organize events with the CrowdSec community.
-    * Documentation support: Contribute to improving CrowdSec's documentation by providing feedback and updates.
-    * Advocacy: Act as a passionate advocate for CrowdSec, spreading the word about its mission and impact in cybersecurity.
-    * Code contributions: Contribute to CrowdSec's open source codebase, whether through bug fixes, new features, or improving existing functionality.
+### Meeting Minutes can be found [here](https://docs.google.com/document/d/1WX-uFs5tB2TCpwcauqsd4GTPBfslls8h4rtOsJZJpQU/edit?usp=sharing).
